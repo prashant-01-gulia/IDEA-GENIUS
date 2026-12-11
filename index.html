@@ -1,0 +1,376 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>IDEA GENIUS | Turn Ideas Into Reality</title>
+  <meta name="description" content="Generate creative business, app and content ideas with IDEA GENIUS.">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+
+<body>
+  <header class="navbar">
+    <a href="#" class="logo">
+      <span class="logo-icon">✦</span>
+      IDEA <span>GENIUS</span>
+    </a>
+
+    <nav>
+      <a href="#generator">Generate Ideas</a>
+      <a href="#features">Features</a>
+    </nav>
+
+    <a href="#generator" class="nav-button">Get Started ↗</a>
+    
+  </header>
+
+  <main>
+    <section class="hero">
+<div class="ai-core" aria-label="IDEA GENIUS holographic AI core">
+        <div class="ai-core-orbit orbit-one"></div>
+        <div class="ai-core-orbit orbit-two"></div>
+        <div class="ai-core-orbit orbit-three"></div>
+        <div class="ai-core-glow"></div>
+        <div class="ai-core-center">
+          <span class="ai-core-symbol">✦</span>
+          <span class="ai-core-label">AI CORE</span>
+        </div>
+        <span class="ai-core-scanline"></span>
+      </div>
+
+      <div class="status">
+        <span class="status-dot"></span>
+        YOUR NEXT BIG IDEA STARTS HERE
+      </div>
+
+      <h1>
+        Think Bigger.<br>
+        Build <span>Smarter.</span>
+      </h1>
+
+      <p class="hero-description">
+        Turn your imagination into powerful ideas.
+        Discover new possibilities for your business, apps
+        and creative projects.
+      </p>
+
+      
+    </section>
+
+
+
+    <section class="code-studio-shell" id="code-studio">
+
+  <header class="studio-topbar">
+    <div class="studio-brand">
+      <div class="studio-brand-icon">✦</div>
+      <div>
+        <h2>IDEA GENIUS</h2>
+        <span>AI DEVELOPMENT STUDIO</span>
+      </div>
+    </div>
+
+    <div class="studio-project-name">
+      <span class="studio-live-dot"></span>
+      NEW PROJECT
+    </div>
+
+    <div class="studio-top-actions">
+      <span class="studio-version">STUDIO 2.0</span>
+<button type="button" class="studio-menu-toggle" id="studio-menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰ MENU</button>
+      <div class="auth-area">
+  <button type="button" id="google-login-btn">
+    Sign in with Google
+  </button>
+
+  <button type="button" id="google-logout-btn" hidden>
+    Sign out
+  </button>
+
+  <span id="user-info"></span>
+</div>
+      <span class="studio-avatar">AI</span>
+    </div>
+  </header>
+
+  <div class="studio-dashboard">
+
+    <aside class="studio-sidebar">
+      <span class="studio-side-label">WORKSPACE</span>
+
+      <a class="studio-nav-item active" href="#workspace-overview">
+        <span>⌂</span> Overview
+      </a>
+
+      <a class="studio-nav-item" href="#generator">
+        <span>✧</span> Idea Generator
+      </a>
+
+      <a class="studio-nav-item" href="#ai-combo">
+        <span>◈</span> Multi AI
+      </a>
+
+      <a class="studio-nav-item" href="#studio-prompt-panel">
+        <span>⌘</span> Code Studio
+      </a>
+
+      <div class="studio-sidebar-divider"></div>
+
+      <span class="studio-side-label">DEVELOPMENT</span>
+
+      <div class="studio-nav-item">
+        <span>▤</span> My Projects
+      </div>
+
+      <div class="studio-nav-item">
+        <span>⌁</span> Code History
+      </div>
+
+      <div class="studio-sidebar-bottom">
+        <div class="studio-ai-status">
+          <span class="studio-live-dot"></span>
+          AI SYSTEM ONLINE
+        </div>
+        <span>POWERED BY IDEA GENIUS</span>
+      </div>
+    </aside>
+
+    <main class="studio-main">
+
+      <div class="studio-heading" id="workspace-overview">
+        <div>
+          <span class="studio-eyebrow">✦ YOUR CREATIVE WORKSPACE</span>
+          <h1>Build Something <span>Extraordinary.</span></h1>
+          <p>Describe your vision. Let AI turn it into real code.</p>
+        </div>
+        <div class="studio-heading-symbol">⌘</div>
+      </div>
+
+      <section class="generator" id="generator">
+        <div class="section-heading">
+          <span class="gold-label">AI IDEA GENERATOR</span>
+          <h2>What do you want to create?</h2>
+          <p>Tell us your goal. Let's explore what's possible.</p>
+        </div>
+
+        <form id="idea-form">
+          <label for="category">Choose your category</label>
+
+          
+<input
+  type="text"
+  id="category"
+  name="category"
+  placeholder="Any topic — Coding, Business, Gaming, Study..."
+  maxlength="200"
+  autocomplete="off"
+/>
+
+
+          <label for="goal">Describe your goal</label>
+
+          <textarea
+            id="goal"
+            name="goal"
+            rows="4"
+            placeholder="Example: I want to start an online business with a small budget..."
+            required
+          ></textarea>
+
+          <div class="form-bottom">
+            <span>✦ Creativity has no limits</span>
+            <span>Free to explore</span>
+          </div>
+
+          <button type="submit" id="generate-btn">
+            <span>Generate My Ideas</span>
+            <span>✦</span>
+          </button>
+        </form>
+
+        <div id="results" class="results" aria-live="polite">
+          <div class="results-placeholder">
+            <span class="placeholder-icon">✧</span>
+            <h3>Your next big idea awaits.</h3>
+            <p>Your generated ideas will appear here.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="generator" id="ai-combo">
+  <div class="section-heading">
+    <span class="gold-label">MULTI-AI WORKSPACE</span>
+    <h2>Ask Once. Compare Three Answers.</h2>
+    <p>Compare answers from connected AI services in one place.</p>
+  </div>
+
+  <form id="compare-form">
+    <label for="compare-question">Your question</label>
+    <textarea
+      id="compare-question"
+      rows="4"
+      maxlength="2000"
+      placeholder="Ask a question for all AI services..."
+      required
+    ></textarea>
+
+    <button type="submit" id="compare-btn">
+      <span>Compare AI Answers</span>
+      <span>✦</span>
+    </button>
+  </form>
+
+  <div id="compare-results" class="results" aria-live="polite"></div>
+</section>
+
+      <section class="studio-prompt-panel" id="studio-prompt-panel">
+
+        <div class="studio-panel-heading">
+          <div>
+            <span class="studio-step">01 / PROJECT SETUP</span>
+            <h3>What are we creating today?</h3>
+          </div>
+          <span class="studio-panel-icon">✧</span>
+        </div>
+
+        <form id="code-form" class="studio-code-form">
+
+          <label for="code-language">PROGRAMMING LANGUAGE</label>
+
+          <div class="studio-select-wrap">
+            <span class="studio-control-icon">⌘</span>
+            <select id="code-language" name="language" required>
+              <option value="html">HTML</option>
+              <option value="css">CSS</option>
+              <option value="javascript">JavaScript</option>
+              <option value="python">Python</option>
+            </select>
+            <span class="studio-select-arrow">⌄</span>
+          </div>
+
+          <label for="code-prompt">DESCRIBE YOUR PROJECT</label>
+
+          <textarea
+            id="code-prompt"
+            rows="5"
+            maxlength="4000"
+            placeholder="Tell AI what you want to build...&#10;&#10;Example: Create a futuristic gaming website with animated cards, glowing buttons and a responsive layout."
+            required
+          ></textarea>
+
+          <div class="studio-prompt-footer">
+            <span>✦ Be creative. AI will handle the code.</span>
+            <span>MAX 4000 CHARACTERS</span>
+          </div>
+
+          <button type="submit" id="code-generate-btn">
+            <span>✦</span>
+            <span>GENERATE CODE WITH AI</span>
+            <span>→</span>
+          </button>
+
+        </form>
+      </section>
+
+      <section class="studio-editor-panel">
+
+        <div class="studio-editor-toolbar">
+          <div class="studio-editor-title">
+            <span class="studio-live-dot"></span>
+            <span>AI CODE EDITOR</span>
+          </div>
+          <span class="studio-editor-language">GENERATED OUTPUT</span>
+        </div>
+
+        <div id="code-results" class="studio-code-results" aria-live="polite">
+          <div class="studio-empty-state">
+            <div class="studio-empty-icon">⌘</div>
+            <h3>Your next creation starts here.</h3>
+            <p>Generate your first code project and see the magic happen.</p>
+            <span class="studio-empty-tag">WAITING FOR YOUR FIRST PROMPT</span>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <aside class="studio-assistant">
+
+      <div class="studio-assistant-heading">
+        <div class="studio-assistant-avatar">✦</div>
+        <div>
+          <h3>AI Assistant</h3>
+          <span><i></i> READY TO HELP</span>
+        </div>
+      </div>
+
+      <div class="studio-assistant-card">
+        <span class="studio-assistant-label">YOUR AI PARTNER</span>
+        <div class="studio-orb">✦</div>
+        <h3>Imagine it.<br/>Build it.</h3>
+        <p>Turn your imagination into working programming code.</p>
+      </div>
+
+      <div class="studio-assistant-section">
+        <span class="studio-side-label">QUICK TIPS</span>
+
+        <div class="studio-tip">
+          <span>01</span>
+          <p>Describe exactly what your project should do.</p>
+        </div>
+
+        <div class="studio-tip">
+          <span>02</span>
+          <p>Choose the programming language you need.</p>
+        </div>
+
+        <div class="studio-tip">
+          <span>03</span>
+          <p>Review and test the generated code.</p>
+        </div>
+      </div>
+
+      <div class="studio-assistant-bottom">
+        <span class="studio-live-dot"></span>
+        GEMINI AI CONNECTED
+      </div>
+
+    </aside>
+
+  </div>
+</section>
+
+    <section class="features" id="features">
+      <div class="feature-card">
+        <span>✦</span>
+        <h3>Creative Thinking</h3>
+        <p>Explore fresh possibilities for your next project.</p>
+      </div>
+
+      <div class="feature-card">
+        <span>◈</span>
+        <h3>Multiple Categories</h3>
+        <p>Discover ideas for apps, business, gaming and content.</p>
+      </div>
+
+      <div class="feature-card">
+        <span>↗</span>
+        <h3>Take Action</h3>
+        <p>Move from inspiration toward your next creation.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#" class="logo">IDEA <span>GENIUS</span></a>
+    <p>Built for people who think beyond limits.</p>
+    <p>© 2026 IDEA GENIUS</p>
+  </footer>
+  <script type="module" src="firebase-auth.js"></script>
+</body>
+</html>

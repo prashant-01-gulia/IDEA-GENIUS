@@ -1,0 +1,188 @@
+<section class="code-studio-shell" id="code-studio">
+
+  <header class="studio-topbar">
+    <div class="studio-brand">
+      <div class="studio-brand-icon">✦</div>
+      <div>
+        <h2>IDEA GENIUS</h2>
+        <span>AI DEVELOPMENT STUDIO</span>
+      </div>
+    </div>
+
+    <div class="studio-project-name">
+      <span class="studio-live-dot"></span>
+      NEW PROJECT
+    </div>
+
+    <div class="studio-top-actions">
+      <span class="studio-version">STUDIO 2.0</span>
+      <span class="studio-avatar">AI</span>
+    </div>
+  </header>
+
+  <div class="studio-dashboard">
+
+    <aside class="studio-sidebar">
+      <span class="studio-side-label">WORKSPACE</span>
+
+      <a class="studio-nav-item active" href="#code-studio">
+        <span>⌘</span> Code Studio
+      </a>
+
+      <a class="studio-nav-item" href="#generator">
+        <span>✧</span> Idea Generator
+      </a>
+
+      <a class="studio-nav-item" href="#ai-combo">
+        <span>◈</span> Multi AI
+      </a>
+
+      <div class="studio-sidebar-divider"></div>
+
+      <span class="studio-side-label">DEVELOPMENT</span>
+
+      <div class="studio-nav-item">
+        <span>▤</span> My Projects
+      </div>
+
+      <div class="studio-nav-item">
+        <span>⌁</span> Code History
+      </div>
+
+      <div class="studio-sidebar-bottom">
+        <div class="studio-ai-status">
+          <span class="studio-live-dot"></span>
+          AI SYSTEM ONLINE
+        </div>
+        <span>POWERED BY IDEA GENIUS</span>
+      </div>
+    </aside>
+
+    <main class="studio-main">
+
+      <div class="studio-heading">
+        <div>
+          <span class="studio-eyebrow">✦ YOUR CREATIVE WORKSPACE</span>
+          <h1>Build Something <span>Extraordinary.</span></h1>
+          <p>Describe your vision. Let AI turn it into real code.</p>
+        </div>
+        <div class="studio-heading-symbol">⌘</div>
+      </div>
+
+      <section class="studio-prompt-panel">
+
+        <div class="studio-panel-heading">
+          <div>
+            <span class="studio-step">01 / PROJECT SETUP</span>
+            <h3>What are we creating today?</h3>
+          </div>
+          <span class="studio-panel-icon">✧</span>
+        </div>
+
+        <form id="code-form" class="studio-code-form">
+
+          <label for="code-language">PROGRAMMING LANGUAGE</label>
+
+          <div class="studio-select-wrap">
+            <span class="studio-control-icon">⌘</span>
+            <select id="code-language" name="language" required>
+              <option value="html">HTML</option>
+              <option value="css">CSS</option>
+              <option value="javascript">JavaScript</option>
+              <option value="python">Python</option>
+            </select>
+            <span class="studio-select-arrow">⌄</span>
+          </div>
+
+          <label for="code-prompt">DESCRIBE YOUR PROJECT</label>
+
+          <textarea
+            id="code-prompt"
+            rows="5"
+            maxlength="4000"
+            placeholder="Tell AI what you want to build...&#10;&#10;Example: Create a futuristic gaming website with animated cards, glowing buttons and a responsive layout."
+            required
+          ></textarea>
+
+          <div class="studio-prompt-footer">
+            <span>✦ Be creative. AI will handle the code.</span>
+            <span>MAX 4000 CHARACTERS</span>
+          </div>
+
+          <button type="submit" id="code-generate-btn">
+            <span>✦</span>
+            <span>GENERATE CODE WITH AI</span>
+            <span>→</span>
+          </button>
+
+        </form>
+      </section>
+
+      <section class="studio-editor-panel">
+
+        <div class="studio-editor-toolbar">
+          <div class="studio-editor-title">
+            <span class="studio-live-dot"></span>
+            <span>AI CODE EDITOR</span>
+          </div>
+          <span class="studio-editor-language">GENERATED OUTPUT</span>
+        </div>
+
+        <div id="code-results" class="studio-code-results" aria-live="polite">
+          <div class="studio-empty-state">
+            <div class="studio-empty-icon">⌘</div>
+            <h3>Your next creation starts here.</h3>
+            <p>Generate your first code project and see the magic happen.</p>
+            <span class="studio-empty-tag">WAITING FOR YOUR FIRST PROMPT</span>
+          </div>
+        </div>
+
+      </section>
+
+    </main>
+
+    <aside class="studio-assistant">
+
+      <div class="studio-assistant-heading">
+        <div class="studio-assistant-avatar">✦</div>
+        <div>
+          <h3>AI Assistant</h3>
+          <span><i></i> READY TO HELP</span>
+        </div>
+      </div>
+
+      <div class="studio-assistant-card">
+        <span class="studio-assistant-label">YOUR AI PARTNER</span>
+        <div class="studio-orb">✦</div>
+        <h3>Imagine it.<br/>Build it.</h3>
+        <p>Turn your imagination into working programming code.</p>
+      </div>
+
+      <div class="studio-assistant-section">
+        <span class="studio-side-label">QUICK TIPS</span>
+
+        <div class="studio-tip">
+          <span>01</span>
+          <p>Describe exactly what your project should do.</p>
+        </div>
+
+        <div class="studio-tip">
+          <span>02</span>
+          <p>Choose the programming language you need.</p>
+        </div>
+
+        <div class="studio-tip">
+          <span>03</span>
+          <p>Review and test the generated code.</p>
+        </div>
+      </div>
+
+      <div class="studio-assistant-bottom">
+        <span class="studio-live-dot"></span>
+        GEMINI AI CONNECTED
+      </div>
+
+    </aside>
+
+  </div>
+</section>

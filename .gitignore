@@ -1,0 +1,17 @@
+.env
+node_modules/
+android/.gradle/
+android/app/build/
+
+# Firebase credentials and secrets
+google-services.json
+**/google-services.json
+service-account*.json
+*-service-account*.json
+*.pem
+*.key
+
+# Local environment and backup files
+.env.*
+*.before-*
+android/gradle/wrapper/*.backup
