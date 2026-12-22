@@ -18,6 +18,7 @@ const PORT = process.env.PORT || 3000;
 
 app.use(cors());
 app.use(express.json({ limit: "20kb" }));
+app.use((req, res, next) => { console.log("API request:", req.method, req.originalUrl); next(); });
 // Firebase login security middleware
 async function requireFirebaseAuth(req, res, next) {
   const authHeader = req.headers.authorization || "";
